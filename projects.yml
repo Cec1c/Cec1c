@@ -83,21 +83,21 @@ featured:
       - "Transparent always-on-top Wardogs mortar HUD solving map"
       - "azimuth & range in real time via OpenCV & Tesseract."
 
-  - repo: Cec1c/PVF-MCP
-    slug: pvf-mcp
-    title_zh: PVF-MCP
-    title_en: PVF-MCP
+  - repo: Cec1c/PVF-CLI
+    slug: pvf-cli
+    title_zh: PVF-CLI
+    title_en: PVF-CLI
     aspect: knock
     language: Go
     language_color: "#58B9D0"
-    badge: release
-    tag3: "stdio MCP"
+    badge: static
+    tag2: "NKPI · CLI"
     lines_zh:
-      - "面向 pvfUtility 的 stdio MCP 服务端，提供 26 个"
-      - "工具完成 PVF 检索、结构化编辑与当前文档读取。"
+      - "独立的 DNF PVF 命令行工具，脱离 pvfUtility 实现"
+      - "归档检视、分块检索、安全导出与受控补丁校验。"
     lines_en:
-      - "stdio MCP server for pvfUtility exposing 26 tools for PVF"
-      - "archive search, structured editing & active document read."
+      - "Standalone DNF PVF CLI for inspection, search, safe"
+      - "export and hash-verified raw/token archive patching."
 
   - repo: Cec1c/codex-cli-ultra
     slug: codex-cli-ultra
@@ -123,7 +123,7 @@ language_ignore:
 ignore:
   - Cec1c/Cec1c
   - Cec1c/Mansus
-  - Cec1c/PVF-CLI
+  - Cec1c/PVF-MCP
   - Cec1c/DNF90GM
   - Cec1c/ERPNext-MCP
   - Cec1c/cpamp-theme-studio
